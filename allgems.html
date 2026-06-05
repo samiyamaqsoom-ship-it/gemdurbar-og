@@ -1,0 +1,286 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>All Gems - Gemdurbar</title>
+
+  <!-- CSS FILE -->
+  <link rel="stylesheet" href="allgems.css">
+
+  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;500;600;700&family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
+
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+   
+  <link rel="stylesheet"
+href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+</head>
+<body>
+   
+    <!-- NAVBAR -->
+    <nav class="navbar">
+
+        <!-- LEFT SIDE -->
+        <div class="nav-left">
+
+            <!-- MENU BUTTON -->
+            <div class="menu-btn" id="menuBtn">
+
+                <span></span>
+                <span></span>
+                <span></span>
+
+            </div>
+
+            <!-- LOGO -->
+            <a href="index.html">
+              <h1 class="logo">
+                GEMDURBAR
+            </h1>
+          </a>
+
+        </div>
+
+    </nav>
+
+    <!-- SIDEBAR -->
+    <div class="sidebar" id="sidebar">
+
+        <!-- CLOSE BUTTON -->
+        <div class="close-btn" id="closeBtn">
+            &times;
+        </div>
+
+        <!-- SIDEBAR LOGO -->
+        <h1 class="sidebar-logo">
+            GEMDURBAR
+        </h1>
+
+        <!-- NAV LINKS -->
+        <a href="index.html">Home</a>
+
+        <a href="allgems.html">All Gems</a>
+
+        <a href="custom.html">Custom Designs</a>
+
+        <a href="gemguide.html">Gem Guide</a>
+
+        <a href="index.html#footer">About</a>
+
+    </div>
+    
+<script>const menuBtn = document.getElementById("menuBtn");
+
+const sidebar = document.getElementById("sidebar");
+
+const closeBtn = document.getElementById("closeBtn");
+
+const overlay = document.getElementById("overlay");
+
+/* OPEN MENU */
+menuBtn.addEventListener("click", () => {
+
+    sidebar.classList.add("active");
+
+    overlay.classList.add("active");
+
+    menuBtn.classList.add("active");
+
+});
+
+/* CLOSE FUNCTION */
+function closeMenu(){
+
+    sidebar.classList.remove("active");
+
+    overlay.classList.remove("active");
+
+    menuBtn.classList.remove("active");
+
+}
+
+/* CLOSE BUTTON */
+closeBtn.addEventListener("click", closeMenu);
+
+/* OVERLAY CLICK */
+overlay.addEventListener("click", closeMenu);</script>
+
+    <!-- OVERLAY -->
+    <div class="overlay" id="overlay"></div>
+
+
+<!-- OVERLAY -->
+<div class="overlay" id="overlay"></div>
+
+
+<!-- HERO SECTION -->
+<section class="all-gems-hero">
+
+    <!-- OVERLAY -->
+    <div class="hero-overlay"></div>
+
+    <!-- CONTENT -->
+    <div class="hero-content">
+        <p class="hero-subtitle">PREMIUM COLLECTION</p>
+
+        <h1>
+            Explore <span>All Gems</span>
+        </h1>
+
+        <p class="hero-description">
+            Discover rare gemstones crafted with elegance, luxury,
+            and timeless brilliance only at Gemdurbar.
+        </p>
+
+        <div class="hero-buttons">
+            <a href="#" class="btn-primary">Shop Now</a>
+            <a href="#collection" class="btn-secondary">View Collection</a>
+        </div>
+    </div>
+
+</section>
+
+<div class="section-title">
+  <span><h1 id="collection">Gems Collection</h1></span>
+</div>
+   <div class="gems-container">
+    <div class="gem-card">
+      <img src="https://i.pinimg.com/736x/28/28/4c/28284c68d3d0b61839d3dbea80cd7a73.jpg" alt="ruby">
+      <h2>Ruby</h2>
+    </div>
+
+    <div class="gem-card">
+      <img src="https://img.freepik.com/premium-photo/emerald-dark-background_807701-4031.jpg" alt="Emerald">
+      <h2>Emerald</h2>
+    </div>
+
+    <div class="gem-card">
+      <img src="https://img.freepik.com/premium-photo/crystal-clear-logo_883401-179.jpg" alt="Sapphire">
+      <h2>Sapphire</h2>
+    </div>
+
+    <div class="gem-card">
+      <img src="https://png.pngtree.com/thumb_back/fh260/background/20230930/pngtree-d-illustration-dark-reflection-table-hosting-a-round-topaz-gem-with-image_13543300.png" alt="Topaz">
+      <h2>Topaz</h2>
+    </div>
+
+    <div class="gem-card">
+      <img src="https://images2.bonhams.com/image?src=Images%2Flive%2F2016-04%2F08%2F24007342-3-1.jpg&width=580" alt="aquamarine">
+      <h2>Aquamarine</h2>
+    </div>
+
+    <div class="gem-card">
+      <img src="https://i.pinimg.com/736x/2d/36/f3/2d36f33fef9b712f672556a172209bc6.jpg" alt="Ruby">
+      <h2>Diamond</h2>
+    </div>
+
+    <div class="gem-card">
+      <img src="https://img.freepik.com/premium-photo/diamond-laying-shiny-black-sand-commercial-use_1059430-30643.jpg" alt="Ruby">
+      <h2>Citrine</h2>
+    </div>
+
+    <div class="gem-card">
+      <img src="https://img.freepik.com/premium-photo/red-diamond-sits-black-surface_916191-1035.jpg" alt="Ruby">
+      <h2>Garnet</h2>
+    </div>
+
+    <div class="gem-card">
+      <img src="https://www.nobbier.com/wp-content/uploads/2024/11/musgravite-purple-gemstone-brilliance-1024x574.jpg" alt="Amethyst">
+      <h2>Amethyst</h2>
+    </div>
+
+    <div class="gem-card">
+      <img src="https://crystalith.com/images/large/exploring-gia-certified-sapphires-close-up.webp" alt="Emerald">
+      <h2>Blue Topaz</h2>
+    </div>
+
+    <div class="gem-card">
+      <img src="https://crystalith.com/images/large/are-black-diamonds-real-diamonds-close-up-black-diamond.webp" alt="Sapphire">
+      <h2>Black Diamond</h2>
+    </div>
+
+    <div class="gem-card">
+      <img src="https://i.etsystatic.com/14747698/r/il/1eb54f/2378323810/il_600x600.2378323810_d9m0.jpg" alt="Topaz">
+      <h2>Quartz</h2>
+    </div>
+
+    <div class="gem-card">
+      <img src="https://ey2ryzknnqj.exactdn.com/wp-content/uploads/2023/05/freepik__the-style-is-candid-image-photography-with-natural__96410.jpg" alt="aquamarine">
+      <h2>Black Sapphire</h2>
+    </div>
+
+    <div class="gem-card">
+      <img src=https://img.freepik.com/premium-photo/close-up-gem_917856-8403.jpg>
+      <h2>Alexanderite</h2>
+    </div>
+
+    <div class="gem-card">
+      <img src="https://img.freepik.com/premium-photo/large-pearl-oyster-dark-background_1009902-47364.jpg" alt="Ruby">
+      <h2>Pearls</h2>
+    </div>
+   
+   <div class="gem-card">
+      <img src="https://img.freepik.com/premium-photo/green-peridot-crystal-gem-isolated-black-background_107173-26693.jpg"
+      >
+      <h2>Peridot</h2>
+    </div>
+
+    <div class="gem-card">
+      <img src="https://i.etsystatic.com/12275545/r/il/ec8ae2/1197157299/il_340x270.1197157299_cgy1.jpg">
+      <h2>Turquoise</h2>
+    </div>
+
+    <div class="gem-card">
+      <img src="https://tse2.mm.bing.net/th/id/OIP._Ger5E0cVcqroZlq-9QN1AHaEL?rs=1&pid=ImgDetMain&o=7&rm=3" alt="ruby">
+      <h2>Opal</h2>
+    </div>
+
+    <div class="gem-card">
+      <img src="https://img.freepik.com/premium-photo/yellow-diamond-sits-piece-wood_186938-1317.jpg">
+      <h2>Yellow Sapphire
+    </div>
+
+    <div class="gem-card">
+      <img src="https://img.pikbest.com/ai/illus_our/20230428/1d1eadce977a8452a57e8cb3adbe0b5d.jpg!bw700" alt="Topaz">
+      <h2>Pink Sapphire</h2>
+    </div>
+
+   </div>
+ <footer class="luxury-footer">
+    <div class="footer-content">
+
+        <div class="footer-logo">
+            <h2>AllGems</h2>
+            <p>Discover the beauty and precious gemstones.</p>
+        </div>
+
+        <div class="footer-section">
+            <h3>Popular Gems</h3>
+            <a href="#">Diamond</a>
+            <a href="#">Sapphire</a>
+            <a href="#">Emerald</a>
+            <a href="#">Ruby</a>
+        </div>
+
+        <div class="footer-section">
+            <h3>Resources</h3>
+            <a href="#">Birthstones</a>
+            <a href="#">Rare Gemstones</a>
+            <a href="#">Buying Guide</a>
+            <a href="#">FAQs</a>
+        </div>
+
+        <div class="footer-section">
+            <h3>Contact</h3>
+            <p>Email: info@gemguide.com</p>
+            <p>Phone: +91 98765 43210</p>
+        </div>
+
+    </div>
+
+    <div class="footer-bottom">
+        <p>© 2026 GemGuide. All Rights Reserved.</p>
+    </div>
+</footer>
+</body>
+</html>
